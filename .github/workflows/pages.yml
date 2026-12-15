@@ -31,7 +31,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment_retry.outputs.page_url || steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
 
@@ -55,6 +55,9 @@ jobs:
       # deploy-pages 紧跟着上传去查产物，偶尔会查到 0 个（刚上传的产物还没进 API 的列表）：
       # App 仓库的 Pages 2026-11-24、11-25、11-29 三次都是这样红的。这里先等它出现再部署，
       # 最多等 60 秒；查不到就按失败处理。
+      #
+      # 重跑（`gh run rerun`）时同一次运行里会有**两个**同名产物（上一次尝试留下的 + 这一次刚传的），
+      # 所以只认「最新的那一个」：2026-12-16 重跑 49630164991 时，按单个 id 匹配的写法等了 60 秒也没匹配上。
       - name: Wait for the artifact to be listed
         env:
           GH_TOKEN: ${{ github.token }}
@@ -62,7 +65,7 @@ jobs:
           for i in $(seq 1 30); do
             # gh api 出错时会把错误 JSON 打到 stdout，所以不能只看「有没有输出」，要认纯数字的 id
             id=$(gh api "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts" \
-                   --jq '.artifacts[] | select(.name == "github-pages") | .id' 2>/dev/null) || id=""
+                   --jq '[.artifacts[] | select(.name == "github-pages" and .expired == false)] | sort_by(.created_at) | last | .id // empty' 2>/dev/null) || id=""
             if [[ "$id" =~ ^[0-9]+$ ]]; then
               echo "artifact github-pages is listed (id $id, try $i)"
               exit 0
@@ -74,4 +77,12 @@ jobs:
 
       - name: Deploy to GitHub Pages
         id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      # 上一步偶尔报「Found 0 artifact(s)」（2026-12-16 自动部署那次就是：等待步骤已经查到产物，
+      # deploy-pages 自己的查询却还是 0 个）。隔一步再试一次；两次都失败才算失败。
+      - name: Deploy to GitHub Pages (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
