@@ -9,7 +9,7 @@ Branchbase 的更新清单（feed）：App 定时拉取的一份静态 JSON —�
 
 | 键 | 谁写 | 说明 |
 |---|---|---|
-| `builds` | App 仓库的发版流水线（自动） | **不要手改**，下一次发布会覆盖 |
+| `builds` / `releases` | App 仓库的发版流水线（自动） | **不要手改**，下一次发布会覆盖 |
 | `announcements` / `events` | 人 | 直接编辑 `feed.json`（网页编辑器或 git） |
 | `builds.<包名>.tracks.<轨道>.minSupported` | 人 | 流水线更新该轨道时会保留这个值 |
 
@@ -56,6 +56,7 @@ Branchbase 的更新清单（feed）：App 定时拉取的一份静态 JSON —�
 | `builds.<包名>.channel` | `stable` / `beta` / `dev` / `test` / `perf`，只作展示 |
 | `builds.<包名>.tracks.<轨道>` | `stable` = 正式发布里的那个 APK；`prerelease` = Beta 预发布里的那个 |
 | `minSupported` | 低于它的本包构建必须更新；0 = 不强制 |
+| `release` | 这条轨道出自哪场发布（`releases` 的键） |
 | `url` / `size` / `sha256` | 更新包的下载地址、字节数、小写 hex 摘要 |
-| `notes.zh` / `notes.en` | 发布页的中英文正文 |
+| `releases.<tag>.notes.zh` / `.en` | 发布页的中英文正文 |
 | `{zh, en}` | App 按界面语言取，缺一个回落到另一个 |
