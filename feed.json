@@ -127,6 +127,38 @@
       }
     }
   },
-  "announcements": [],
+  "announcements": [
+    {
+      "id": "test-banner-20261216",
+      "level": "maintenance",
+      "block": false,
+      "title": {
+        "zh": "测试公告（验收用）",
+        "en": "Test announcement (verification)"
+      },
+      "body": {
+        "zh": "这是一条**验收用**的测试公告，没有实际内容。\n\n- 用来确认公告细条与详情对话框的渲染\n- 验收完会被删掉",
+        "en": "This is a **verification-only** test announcement with no real content.\n\n- Used to check the announcement banner and detail dialog\n- It will be removed after verification"
+      },
+      "from": "2026-12-16T00:00:00+08:00",
+      "until": "2026-12-23T00:00:00+08:00",
+      "url": "https://github.com/SunsetRNE/branchbase-feed"
+    },
+    {
+      "id": "test-block-20261216",
+      "level": "critical",
+      "block": true,
+      "title": {
+        "zh": "测试阻断公告（验收用）",
+        "en": "Test blocking announcement (verification)"
+      },
+      "body": {
+        "zh": "这是一条**验收用**的阻断公告，没有实际内容。\n\n点「知道了」只关这一次，下次拉取时它还在时间窗内会再出。",
+        "en": "This is a **verification-only** blocking announcement with no real content.\n\n\"Got it\" only closes it this time; it comes back on the next fetch while it is still in its time window."
+      },
+      "from": "2026-12-16T00:00:00+08:00",
+      "until": "2026-12-23T00:00:00+08:00"
+    }
+  ],
   "events": []
 }
