@@ -131,6 +131,7 @@
   "events": [
     {
       "id": "test-event-20261216",
+      "level": "critical",
       "title": {
         "zh": "测试事件：通知与弹窗",
         "en": "Test event: notification and dialog"

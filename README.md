@@ -41,6 +41,7 @@ Branchbase 的更新清单（feed）：App 定时拉取的一份静态 JSON —�
 ```json
 {
   "id": "event-20261220",
+  "level": "critical",
   "title": { "zh": "……", "en": "…" },
   "body": { "zh": "……", "en": "…" },
   "at": "2026-12-20T10:00:00+08:00",
@@ -48,6 +49,9 @@ Branchbase 的更新清单（feed）：App 定时拉取的一份静态 JSON —�
   "url": "https://…"
 }
 ```
+
+- `level: "critical"` = 紧急事件：后台通知走 HIGH 渠道，横幅弹出。省略或写别的值 = 普通事件，普通通知。
+- 用户在 App 里点「检查重大事件」时，只要事件还在 `at` / `until` 的时间窗内就会再弹一次，与是否推过无关。
 
 ## 字段速查
 
@@ -59,4 +63,5 @@ Branchbase 的更新清单（feed）：App 定时拉取的一份静态 JSON —�
 | `release` | 这条轨道出自哪场发布（`releases` 的键） |
 | `url` / `size` / `sha256` | 更新包的下载地址、字节数、小写 hex 摘要 |
 | `releases.<tag>.notes.zh` / `.en` | 发布页的中英文正文 |
+| `events[].level` | `critical` = 紧急事件（通知横幅弹出）；省略 = 普通事件 |
 | `{zh, en}` | App 按界面语言取，缺一个回落到另一个 |
