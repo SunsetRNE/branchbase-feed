@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T14:03:03+08:00",
+  "updatedAt": "2026-12-16T15:26:55+08:00",
   "releases": {
     "v2.2.0": {
       "publishedAt": "2026-12-14T16:52:22Z",
@@ -10,13 +10,13 @@
       },
       "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.0"
     },
-    "v2.2.7-20261216-1349-43fb3c2-beta": {
-      "publishedAt": "2026-12-16T06:02:55Z",
+    "v2.2.7-20261216-1511-e50b145-beta": {
+      "publishedAt": "2026-12-16T07:26:48Z",
       "notes": {
-        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.2.7-20261216-1259-e110b1b-beta` → `v2.2.7-20261216-1349-43fb3c2-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-1259-e110b1b-beta...v2.2.7-20261216-1349-43fb3c2-beta)\n- **Scope**: **7** commits · **21** files · +1214 −96\n- **Previous release**: [`v2.2.7-20261216-1259-e110b1b-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1259-e110b1b-beta)\n\n<details>\n<summary>Changed files (21, expand)</summary>\n\n- `editor/src/main/assets/textmate/grammars/yaml.tmLanguage.json` — +554 −61\n- `editor/src/test/java/com/branchbase/editor/EditorLanguageTest.kt` — +228 −0\n- `editor/src/test/java/com/branchbase/editor/EditorHighlightPipelineTest.kt` — +116 −0\n- `editor/src/main/java/com/branchbase/editor/EditorLanguages.kt` — +78 −3\n- `docs/specs/VERSION-NOTES.md` — +79 −1\n- `editor/src/main/java/com/branchbase/editor/EditorHighlighting.kt` — +31 −6\n- `app/src/main/java/com/branchbase/ui/settings/HighlightPrefs.kt` — +32 −4\n- `app/src/test/java/com/branchbase/ui/settings/HighlightWiringTest.kt` — +31 −3\n- `editor/src/main/assets/textmate/grammars/LICENSE-redhat-yaml.txt` — +21 −0\n- `editor/src/test/java/com/branchbase/editor/EditorLifecycleTest.kt` — +16 −0\n- `app/src/main/java/com/branchbase/ui/repository/RepositoryFileViewer.kt` — +4 −7\n- `editor/build.gradle.kts` — +6 −0\n- `editor/src/main/java/com/branchbase/editor/BranchbaseCodeEditor.kt` — +5 −1\n- `editor/src/main/assets/textmate/grammars/css.tmLanguage.json` — +3 −3\n- `editor/src/main/assets/textmate/grammars/csharp.tmLanguage.json` — +2 −2\n- `app/src/main/java/com/branchbase/StartupWork.kt` — +3 −0\n- `version.properties` — +1 −1\n- `editor/src/main/assets/textmate/grammars/typescript.tmLanguage.json` — +1 −1\n- `editor/src/main/assets/textmate/grammars/markdown.tmLanguage.json` — +1 −1\n- `editor/src/main/assets/textmate/grammars/javascript.tmLanguage.json` — +1 −1\n- `THIRD-PARTY-NOTICES.md` — +1 −1\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| Bug fixes | 7 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`43fb3c2`](https://github.com/SunsetRNE/Branchbase-Android/commit/43fb3c2fc03b68510e3c693e74086cb76edef6ea) Make embedded-grammar dependencies explicit: a language only highlights when all its prerequisite languages are enabled, enabling one turns its prerequisites on, and disabling one turns its dependents off. — @SunsetRNE\n- [`4d0b33d`](https://github.com/SunsetRNE/Branchbase-Android/commit/4d0b33d4c58a05704f71c14e38686f574a005ef6) Resolve conflicting file extensions by user selection: .h now lists both C and C++ as candidates and highlights with the first enabled one (C when both are on, C++ when only C++ is on). — @SunsetRNE\n- [`9c93654`](https://github.com/SunsetRNE/Branchbase-Android/commit/9c93654e72bb0df00fa6295d36eec90f89757f84) Return the grammar handle when loading is cancelled after the grammar was already acquired, so a cancelled attach no longer pins that grammar in the cache forever. — @SunsetRNE\n- [`eeeb7a5`](https://github.com/SunsetRNE/Branchbase-Android/commit/eeeb7a57a03a3df641637d1e41125d7acac35b4d) Stop the unused analyzer that TextMateLanguage builds in its constructor from registering as a theme listener that nothing ever removes; attach now adds exactly one listener and destroy removes it. — @SunsetRNE\n- [`6817aab`](https://github.com/SunsetRNE/Branchbase-Android/commit/6817aabd071a99dc77ec52963fb86c4c7b88ddae) Keep the caller's code surface color when syntax highlighting attaches: Sora's setColorScheme clears and re-applies all colors, which previously wiped it back to the editor palette's white / near-black. — @SunsetRNE\n- [`27b03c6`](https://github.com/SunsetRNE/Branchbase-Android/commit/27b03c646839b3d5e03e5c1ec433497a09d93038) Fix rules silently dropped by the joni regex engine: rewrite the eight variable-length look-behinds (C# await, CSS selectors, JS/TS using declarations, Markdown strikethrough) as fixed-length ones. — @SunsetRNE\n- [`9d5546c`](https://github.com/SunsetRNE/Branchbase-Android/commit/9d5546c0e1ce6e92ed61be15519947e66dca9d0f) Fix YAML never highlighting: replace the bundled dispatcher grammar (its includes were never shipped) with the self-contained Red Hat YAML grammar, which runs under the joni regex engine. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 7 commits",
-        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.2.7-20261216-1259-e110b1b-beta` → `v2.2.7-20261216-1349-43fb3c2-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-1259-e110b1b-beta...v2.2.7-20261216-1349-43fb3c2-beta)\n- **变更范围**：**7** 个提交 · **21** 个文件 · +1214 −96\n- **上一发布**：[`v2.2.7-20261216-1259-e110b1b-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1259-e110b1b-beta)\n\n<details>\n<summary>变更文件（21 个，点击展开）</summary>\n\n- `editor/src/main/assets/textmate/grammars/yaml.tmLanguage.json` — +554 −61\n- `editor/src/test/java/com/branchbase/editor/EditorLanguageTest.kt` — +228 −0\n- `editor/src/test/java/com/branchbase/editor/EditorHighlightPipelineTest.kt` — +116 −0\n- `editor/src/main/java/com/branchbase/editor/EditorLanguages.kt` — +78 −3\n- `docs/specs/VERSION-NOTES.md` — +79 −1\n- `editor/src/main/java/com/branchbase/editor/EditorHighlighting.kt` — +31 −6\n- `app/src/main/java/com/branchbase/ui/settings/HighlightPrefs.kt` — +32 −4\n- `app/src/test/java/com/branchbase/ui/settings/HighlightWiringTest.kt` — +31 −3\n- `editor/src/main/assets/textmate/grammars/LICENSE-redhat-yaml.txt` — +21 −0\n- `editor/src/test/java/com/branchbase/editor/EditorLifecycleTest.kt` — +16 −0\n- `app/src/main/java/com/branchbase/ui/repository/RepositoryFileViewer.kt` — +4 −7\n- `editor/build.gradle.kts` — +6 −0\n- `editor/src/main/java/com/branchbase/editor/BranchbaseCodeEditor.kt` — +5 −1\n- `editor/src/main/assets/textmate/grammars/css.tmLanguage.json` — +3 −3\n- `editor/src/main/assets/textmate/grammars/csharp.tmLanguage.json` — +2 −2\n- `app/src/main/java/com/branchbase/StartupWork.kt` — +3 −0\n- `version.properties` — +1 −1\n- `editor/src/main/assets/textmate/grammars/typescript.tmLanguage.json` — +1 −1\n- `editor/src/main/assets/textmate/grammars/markdown.tmLanguage.json` — +1 −1\n- `editor/src/main/assets/textmate/grammars/javascript.tmLanguage.json` — +1 −1\n- `THIRD-PARTY-NOTICES.md` — +1 −1\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 缺陷修复 | 7 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`43fb3c2`](https://github.com/SunsetRNE/Branchbase-Android/commit/43fb3c2fc03b68510e3c693e74086cb76edef6ea) fix(file): 必然校验 —— 前置语种勾选联动（2.2.7 / versionCode 630） — @SunsetRNE\n- [`4d0b33d`](https://github.com/SunsetRNE/Branchbase-Android/commit/4d0b33d4c58a05704f71c14e38686f574a005ef6) fix(file): 语法高亮冲突校验 —— .h 取第一个勾着的候选（2.2.7 / versionCode 629） — @SunsetRNE\n- [`9c93654`](https://github.com/SunsetRNE/Branchbase-Android/commit/9c93654e72bb0df00fa6295d36eec90f89757f84) fix(file): 取消加载时归还已经拿到手的语法句柄（2.2.7 / versionCode 628） — @SunsetRNE\n- [`eeeb7a5`](https://github.com/SunsetRNE/Branchbase-Android/commit/eeeb7a57a03a3df641637d1e41125d7acac35b4d) fix(file): 自建分析器不再挂在主题注册表上（2.2.7 / versionCode 627） — @SunsetRNE\n- [`6817aab`](https://github.com/SunsetRNE/Branchbase-Android/commit/6817aabd071a99dc77ec52963fb86c4c7b88ddae) fix(file): 挂上高亮后调用方传的底色不再被冲掉（2.2.7 / versionCode 626） — @SunsetRNE\n- [`27b03c6`](https://github.com/SunsetRNE/Branchbase-Android/commit/27b03c646839b3d5e03e5c1ec433497a09d93038) fix(file): joni 不接受的 look-behind 改写成定长（2.2.7 / versionCode 625） — @SunsetRNE\n- [`9d5546c`](https://github.com/SunsetRNE/Branchbase-Android/commit/9d5546c0e1ce6e92ed61be15519947e66dca9d0f) fix(file): YAML 语法换成 Red Hat 的自包含语法（2.2.7 / versionCode 624） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 7 个提交"
+        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.2.7-20261216-1349-43fb3c2-beta` → `v2.2.7-20261216-1511-e50b145-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-1349-43fb3c2-beta...v2.2.7-20261216-1511-e50b145-beta)\n- **Scope**: **2** commits · **6** files · +88 −5\n- **Previous release**: [`v2.2.7-20261216-1349-43fb3c2-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1349-43fb3c2-beta)\n\n<details>\n<summary>Changed files (6, expand)</summary>\n\n- `editor/src/test/java/com/branchbase/editor/EditorHighlightPipelineTest.kt` — +29 −0\n- `docs/specs/VERSION-NOTES.md` — +22 −1\n- `editor/src/test/java/com/branchbase/editor/EditorLifecycleTest.kt` — +17 −0\n- `editor/src/main/java/com/branchbase/editor/EditorHighlighting.kt` — +13 −2\n- `editor/src/main/java/com/branchbase/editor/BranchbaseCodeEditor.kt` — +6 −1\n- `version.properties` — +1 −1\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| Bug fixes | 2 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`e50b145`](https://github.com/SunsetRNE/Branchbase-Android/commit/e50b145d2de6f5d99e950475e09460afc400047f) Fix syntax highlighting never appearing on device: the analyzer override declared its state parameter non-null, but Sora passes null for the first line, so Kotlin's null check threw before the safety wrapper and no styles were ever produced. — @SunsetRNE\n- [`7f4e246`](https://github.com/SunsetRNE/Branchbase-Android/commit/7f4e246a97e829e72d82d9f9acbc9d1051e1bbb8) Fix syntax highlighting never showing on device: the dispose callback read the current session instead of the one it was created for, so the session just attached was destroyed immediately and the analyzer never delivered any styles. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 2 commits",
+        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.2.7-20261216-1349-43fb3c2-beta` → `v2.2.7-20261216-1511-e50b145-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-1349-43fb3c2-beta...v2.2.7-20261216-1511-e50b145-beta)\n- **变更范围**：**2** 个提交 · **6** 个文件 · +88 −5\n- **上一发布**：[`v2.2.7-20261216-1349-43fb3c2-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1349-43fb3c2-beta)\n\n<details>\n<summary>变更文件（6 个，点击展开）</summary>\n\n- `editor/src/test/java/com/branchbase/editor/EditorHighlightPipelineTest.kt` — +29 −0\n- `docs/specs/VERSION-NOTES.md` — +22 −1\n- `editor/src/test/java/com/branchbase/editor/EditorLifecycleTest.kt` — +17 −0\n- `editor/src/main/java/com/branchbase/editor/EditorHighlighting.kt` — +13 −2\n- `editor/src/main/java/com/branchbase/editor/BranchbaseCodeEditor.kt` — +6 −1\n- `version.properties` — +1 −1\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 缺陷修复 | 2 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`e50b145`](https://github.com/SunsetRNE/Branchbase-Android/commit/e50b145d2de6f5d99e950475e09460afc400047f) fix(file): 分析器首行的空状态不再被非空检查拦下（2.2.7 / versionCode 632） — @SunsetRNE\n- [`7f4e246`](https://github.com/SunsetRNE/Branchbase-Android/commit/7f4e246a97e829e72d82d9f9acbc9d1051e1bbb8) fix(file): 高亮会话不再被旧 effect 当场销毁（2.2.7 / versionCode 631） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 2 个提交"
       },
-      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1349-43fb3c2-beta"
+      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1511-e50b145-beta"
     }
   },
   "builds": {
@@ -47,13 +47,13 @@
           "sha256": "cabe205fd4f7c600c5d29dd1b24c472ae8728b929353efed95a75e0153c378b1"
         },
         "prerelease": {
-          "versionCode": 630,
+          "versionCode": 632,
           "versionName": "2.2.7",
           "minSupported": 0,
-          "release": "v2.2.7-20261216-1349-43fb3c2-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1349-43fb3c2-beta/Branchbase-2.2.7-20261216-1349-43fb3c2-debug-arm64-v8a.apk",
+          "release": "v2.2.7-20261216-1511-e50b145-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1511-e50b145-beta/Branchbase-2.2.7-20261216-1511-e50b145-debug-arm64-v8a.apk",
           "size": 37743418,
-          "sha256": "03ca2d58be05dd7e2bbc363ccedda112d45b3d6cab746a85a9b2b4faf7b4cb3f"
+          "sha256": "9c04133716c84a5322660e5e11848079f24d1ea9c0f8035fe3d82863bf0071d6"
         }
       }
     },
@@ -70,13 +70,13 @@
           "sha256": "2d01c87275a682241141bccd6ab63fb0a8d389b2c9f91ca0dbbae1a7c950ddd9"
         },
         "prerelease": {
-          "versionCode": 630,
+          "versionCode": 632,
           "versionName": "2.2.7",
           "minSupported": 0,
-          "release": "v2.2.7-20261216-1349-43fb3c2-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1349-43fb3c2-beta/Branchbase-2.2.7-20261216-1349-43fb3c2-dev-arm64-v8a.apk",
+          "release": "v2.2.7-20261216-1511-e50b145-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1511-e50b145-beta/Branchbase-2.2.7-20261216-1511-e50b145-dev-arm64-v8a.apk",
           "size": 36888323,
-          "sha256": "7b32c5b62b8d4ad1da05a2edb74650df0a0051447e83ea036ada5af8fe671080"
+          "sha256": "ff46d3bdf70eb3a988e59fe5a6088e0ea4acc274d66f285b87b641f0ec7bcd38"
         }
       }
     },
@@ -93,13 +93,13 @@
           "sha256": "077922c83a73097e3c4003d6541e5ab554b3db502abd477627b15032fbbba5fb"
         },
         "prerelease": {
-          "versionCode": 630,
+          "versionCode": 632,
           "versionName": "2.2.7",
           "minSupported": 0,
-          "release": "v2.2.7-20261216-1349-43fb3c2-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1349-43fb3c2-beta/Branchbase-2.2.7-20261216-1349-43fb3c2-test-arm64-v8a.apk",
+          "release": "v2.2.7-20261216-1511-e50b145-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1511-e50b145-beta/Branchbase-2.2.7-20261216-1511-e50b145-test-arm64-v8a.apk",
           "size": 36888327,
-          "sha256": "ca6034ed3183b253d5bbb52bbd9e13c4410122db5902aef3fba5fa78f07c6c08"
+          "sha256": "2f8c07371e8d5b9cc2c8f379e43939311bff429216a3686135fc53d5de383e91"
         }
       }
     },
@@ -116,13 +116,13 @@
           "sha256": "679cd3be8c8b8db60c9b9cbe5bb5d19b972522dff87051d3a1b462de2dfb31d5"
         },
         "prerelease": {
-          "versionCode": 630,
+          "versionCode": 632,
           "versionName": "2.2.7",
           "minSupported": 0,
-          "release": "v2.2.7-20261216-1349-43fb3c2-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1349-43fb3c2-beta/Branchbase-2.2.7-20261216-1349-43fb3c2-perfBeta-arm64-v8a.apk",
+          "release": "v2.2.7-20261216-1511-e50b145-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1511-e50b145-beta/Branchbase-2.2.7-20261216-1511-e50b145-perfBeta-arm64-v8a.apk",
           "size": 19770746,
-          "sha256": "12ad28b5f144fd30ecb8a397daae5ac6b333a7a77696b59b96922d56f38c9113"
+          "sha256": "78265682ab8d79508f9497ea59f8d836493a898317b1aed6425685c344de57dc"
         }
       }
     }
