@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T11:35:56+08:00",
+  "updatedAt": "2026-12-16T12:14:35+08:00",
   "releases": {
     "v2.2.0": {
       "publishedAt": "2026-12-14T16:52:22Z",
@@ -10,13 +10,13 @@
       },
       "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.0"
     },
-    "v2.2.7-20261216-1125-daaeae2-beta": {
-      "publishedAt": "2026-12-16T03:35:48Z",
+    "v2.2.7-20261216-1205-baceb64-beta": {
+      "publishedAt": "2026-12-16T04:14:30Z",
       "notes": {
-        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.2.7-20261216-0703-19e794e-beta` → `v2.2.7-20261216-1125-daaeae2-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-0703-19e794e-beta...v2.2.7-20261216-1125-daaeae2-beta)\n- **Scope**: **1** commits · **11** files · +190 −27\n- **Previous release**: [`v2.2.7-20261216-0703-19e794e-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-0703-19e794e-beta)\n\n<details>\n<summary>Changed files (11, expand)</summary>\n\n- `app/src/main/java/com/branchbase/core/update/UpdateRuntime.kt` — +67 −10\n- `app/src/test/java/com/branchbase/ui/update/UpdateWiringTest.kt` — +28 −1\n- `docs/specs/update-feed-design.md` — +14 −6\n- `app/src/test/java/com/branchbase/core/update/UpdateDecideTest.kt` — +19 −0\n- `app/src/main/java/com/branchbase/core/update/UpdateDecide.kt` — +14 −5\n- `app/src/main/java/com/branchbase/BranchbaseApp.kt` — +15 −0\n- `docs/specs/VERSION-NOTES.md` — +14 −1\n- `app/src/main/java/com/branchbase/core/update/UpdateStore.kt` — +11 −0\n- `app/src/main/java/com/branchbase/ui/update/UpdateHost.kt` — +5 −3\n- `app/src/main/java/com/branchbase/ui/update/UpdateNotifications.kt` — +2 −0\n- `version.properties` — +1 −1\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| New features | 1 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`daaeae2`](https://github.com/SunsetRNE/Branchbase-Android/commit/daaeae2481e02a897628a7298ef02c72af2d2909) Show major-event details as a dialog straight away when the app is in the foreground and keep system notifications for background checks, and stop pushing events while \"follow updates\" is off. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 1 commits",
-        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.2.7-20261216-0703-19e794e-beta` → `v2.2.7-20261216-1125-daaeae2-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-0703-19e794e-beta...v2.2.7-20261216-1125-daaeae2-beta)\n- **变更范围**：**1** 个提交 · **11** 个文件 · +190 −27\n- **上一发布**：[`v2.2.7-20261216-0703-19e794e-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-0703-19e794e-beta)\n\n<details>\n<summary>变更文件（11 个，点击展开）</summary>\n\n- `app/src/main/java/com/branchbase/core/update/UpdateRuntime.kt` — +67 −10\n- `app/src/test/java/com/branchbase/ui/update/UpdateWiringTest.kt` — +28 −1\n- `docs/specs/update-feed-design.md` — +14 −6\n- `app/src/test/java/com/branchbase/core/update/UpdateDecideTest.kt` — +19 −0\n- `app/src/main/java/com/branchbase/core/update/UpdateDecide.kt` — +14 −5\n- `app/src/main/java/com/branchbase/BranchbaseApp.kt` — +15 −0\n- `docs/specs/VERSION-NOTES.md` — +14 −1\n- `app/src/main/java/com/branchbase/core/update/UpdateStore.kt` — +11 −0\n- `app/src/main/java/com/branchbase/ui/update/UpdateHost.kt` — +5 −3\n- `app/src/main/java/com/branchbase/ui/update/UpdateNotifications.kt` — +2 −0\n- `version.properties` — +1 −1\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 新功能 | 1 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`daaeae2`](https://github.com/SunsetRNE/Branchbase-Android/commit/daaeae2481e02a897628a7298ef02c72af2d2909) feat(update): 重大事件前台直接弹详情（2.2.7 / versionCode 620） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 1 个提交"
+        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.2.7-20261216-1125-daaeae2-beta` → `v2.2.7-20261216-1205-baceb64-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-1125-daaeae2-beta...v2.2.7-20261216-1205-baceb64-beta)\n- **Scope**: **1** commits · **22** files · +269 −25\n- **Previous release**: [`v2.2.7-20261216-1125-daaeae2-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1125-daaeae2-beta)\n\n<details>\n<summary>Changed files (22, expand)</summary>\n\n- `app/src/main/java/com/branchbase/core/update/UpdateRuntime.kt` — +39 −4\n- `app/src/test/java/com/branchbase/ui/update/UpdateWiringTest.kt` — +39 −1\n- `app/src/test/java/com/branchbase/core/update/UpdateDecideTest.kt` — +29 −1\n- `app/src/main/java/com/branchbase/ui/update/UpdateNotifications.kt` — +25 −3\n- `app/src/test/java/com/branchbase/core/update/UpdateFeedParseTest.kt` — +23 −0\n- `docs/specs/update-feed-design.md` — +16 −7\n- `app/src/main/java/com/branchbase/core/update/UpdateDecide.kt` — +14 −7\n- `docs/specs/VERSION-NOTES.md` — +15 −1\n- `app/src/main/java/com/branchbase/ui/update/UpdateSettingsScreen.kt` — +15 −0\n- `app/src/main/java/com/branchbase/core/update/UpdateModels.kt` — +11 −0\n- `app/src/main/res/values/strings.xml` — +4 −0\n- `app/src/main/res/values-ru/strings.xml` — +4 −0\n- `app/src/main/res/values-ko/strings.xml` — +4 −0\n- `app/src/main/res/values-ja/strings.xml` — +4 −0\n- `app/src/main/res/values-id/strings.xml` — +4 −0\n- `app/src/main/res/values-fr/strings.xml` — +4 −0\n- `app/src/main/res/values-es/strings.xml` — +4 −0\n- `app/src/main/res/values-en/strings.xml` — +4 −0\n- `app/src/main/res/values-b+zh+Hant/strings.xml` — +4 −0\n- `app/src/main/res/values-ar/strings.xml` — +4 −0\n- `app/src/main/java/com/branchbase/core/update/UpdateFeed.kt` — +2 −0\n- `version.properties` — +1 −1\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| New features | 1 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`baceb64`](https://github.com/SunsetRNE/Branchbase-Android/commit/baceb6471f9c2ad96c8a08d028a6c2a1c5bbd3fe) Let a feed event's level decide its notification importance (critical events use a new high-importance channel that heads up) and add a separate \"Check for major events\" action that shows event details directly. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 1 commits",
+        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.2.7-20261216-1125-daaeae2-beta` → `v2.2.7-20261216-1205-baceb64-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-1125-daaeae2-beta...v2.2.7-20261216-1205-baceb64-beta)\n- **变更范围**：**1** 个提交 · **22** 个文件 · +269 −25\n- **上一发布**：[`v2.2.7-20261216-1125-daaeae2-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1125-daaeae2-beta)\n\n<details>\n<summary>变更文件（22 个，点击展开）</summary>\n\n- `app/src/main/java/com/branchbase/core/update/UpdateRuntime.kt` — +39 −4\n- `app/src/test/java/com/branchbase/ui/update/UpdateWiringTest.kt` — +39 −1\n- `app/src/test/java/com/branchbase/core/update/UpdateDecideTest.kt` — +29 −1\n- `app/src/main/java/com/branchbase/ui/update/UpdateNotifications.kt` — +25 −3\n- `app/src/test/java/com/branchbase/core/update/UpdateFeedParseTest.kt` — +23 −0\n- `docs/specs/update-feed-design.md` — +16 −7\n- `app/src/main/java/com/branchbase/core/update/UpdateDecide.kt` — +14 −7\n- `docs/specs/VERSION-NOTES.md` — +15 −1\n- `app/src/main/java/com/branchbase/ui/update/UpdateSettingsScreen.kt` — +15 −0\n- `app/src/main/java/com/branchbase/core/update/UpdateModels.kt` — +11 −0\n- `app/src/main/res/values/strings.xml` — +4 −0\n- `app/src/main/res/values-ru/strings.xml` — +4 −0\n- `app/src/main/res/values-ko/strings.xml` — +4 −0\n- `app/src/main/res/values-ja/strings.xml` — +4 −0\n- `app/src/main/res/values-id/strings.xml` — +4 −0\n- `app/src/main/res/values-fr/strings.xml` — +4 −0\n- `app/src/main/res/values-es/strings.xml` — +4 −0\n- `app/src/main/res/values-en/strings.xml` — +4 −0\n- `app/src/main/res/values-b+zh+Hant/strings.xml` — +4 −0\n- `app/src/main/res/values-ar/strings.xml` — +4 −0\n- `app/src/main/java/com/branchbase/core/update/UpdateFeed.kt` — +2 −0\n- `version.properties` — +1 −1\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 新功能 | 1 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`baceb64`](https://github.com/SunsetRNE/Branchbase-Android/commit/baceb6471f9c2ad96c8a08d028a6c2a1c5bbd3fe) feat(update): 事件 level 决定通知重要度 + 独立的「检查重大事件」（2.2.7 / versionCode 621） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 1 个提交"
       },
-      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1125-daaeae2-beta"
+      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1205-baceb64-beta"
     }
   },
   "builds": {
@@ -47,13 +47,13 @@
           "sha256": "cabe205fd4f7c600c5d29dd1b24c472ae8728b929353efed95a75e0153c378b1"
         },
         "prerelease": {
-          "versionCode": 620,
+          "versionCode": 621,
           "versionName": "2.2.7",
           "minSupported": 0,
-          "release": "v2.2.7-20261216-1125-daaeae2-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1125-daaeae2-beta/Branchbase-2.2.7-20261216-1125-daaeae2-debug-arm64-v8a.apk",
-          "size": 37736700,
-          "sha256": "8a8b6738b6b8a79fccad257bc51ff245f441602a339cd268cf81dc901ee36793"
+          "release": "v2.2.7-20261216-1205-baceb64-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1205-baceb64-beta/Branchbase-2.2.7-20261216-1205-baceb64-debug-arm64-v8a.apk",
+          "size": 37740796,
+          "sha256": "5bd2ed7b65426446a01955efd254a1114ddda41f9e3e902fa58b3eea2c999405"
         }
       }
     },
@@ -70,13 +70,13 @@
           "sha256": "2d01c87275a682241141bccd6ab63fb0a8d389b2c9f91ca0dbbae1a7c950ddd9"
         },
         "prerelease": {
-          "versionCode": 620,
+          "versionCode": 621,
           "versionName": "2.2.7",
           "minSupported": 0,
-          "release": "v2.2.7-20261216-1125-daaeae2-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1125-daaeae2-beta/Branchbase-2.2.7-20261216-1125-daaeae2-dev-arm64-v8a.apk",
-          "size": 36865237,
-          "sha256": "f35e93e1f7530fde0ee5e893d6e9e691b340092bd42b13be38122d76718609d7"
+          "release": "v2.2.7-20261216-1205-baceb64-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1205-baceb64-beta/Branchbase-2.2.7-20261216-1205-baceb64-dev-arm64-v8a.apk",
+          "size": 36869317,
+          "sha256": "c6364ef52c32a510195eb5e84264ee805bcaa3f343c2a00202ee9c7588d03721"
         }
       }
     },
@@ -93,13 +93,13 @@
           "sha256": "077922c83a73097e3c4003d6541e5ab554b3db502abd477627b15032fbbba5fb"
         },
         "prerelease": {
-          "versionCode": 620,
+          "versionCode": 621,
           "versionName": "2.2.7",
           "minSupported": 0,
-          "release": "v2.2.7-20261216-1125-daaeae2-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1125-daaeae2-beta/Branchbase-2.2.7-20261216-1125-daaeae2-test-arm64-v8a.apk",
-          "size": 36865241,
-          "sha256": "f70ef54893a1cd97a2738030e27a13bd2b53a6c10ff4cfee5ceaa34d702d7cd0"
+          "release": "v2.2.7-20261216-1205-baceb64-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1205-baceb64-beta/Branchbase-2.2.7-20261216-1205-baceb64-test-arm64-v8a.apk",
+          "size": 36869325,
+          "sha256": "5e69f75a4f498c923f2b4c636598819f387e83492ebb87771372be2468bddd81"
         }
       }
     },
@@ -116,13 +116,13 @@
           "sha256": "679cd3be8c8b8db60c9b9cbe5bb5d19b972522dff87051d3a1b462de2dfb31d5"
         },
         "prerelease": {
-          "versionCode": 620,
+          "versionCode": 621,
           "versionName": "2.2.7",
           "minSupported": 0,
-          "release": "v2.2.7-20261216-1125-daaeae2-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1125-daaeae2-beta/Branchbase-2.2.7-20261216-1125-daaeae2-perfBeta-arm64-v8a.apk",
-          "size": 19747804,
-          "sha256": "69554d96409780cf882c6a25b97fc5366b7378c6afdb2efcb3b60f07840bd238"
+          "release": "v2.2.7-20261216-1205-baceb64-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.7-20261216-1205-baceb64-beta/Branchbase-2.2.7-20261216-1205-baceb64-perfBeta-arm64-v8a.apk",
+          "size": 19751892,
+          "sha256": "fe02fceeea7b182c428a33be9672f331f2ebf5c3bb12e45dc94fda1807fb4d4f"
         }
       }
     }
