@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-16T17:05:21+08:00",
+  "updatedAt": "2026-12-16T20:33:06+08:00",
   "releases": {
     "v2.2.0": {
       "publishedAt": "2026-12-14T16:52:22Z",
@@ -10,13 +10,13 @@
       },
       "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.0"
     },
-    "v2.2.8-20261216-1652-e137e6b-beta": {
-      "publishedAt": "2026-12-16T09:05:13Z",
+    "v2.2.9-20261216-2020-c5ac02c-beta": {
+      "publishedAt": "2026-12-16T12:32:57Z",
       "notes": {
-        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.2.7-20261216-1556-72ae4c3-beta` → `v2.2.8-20261216-1652-e137e6b-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-1556-72ae4c3-beta...v2.2.8-20261216-1652-e137e6b-beta)\n- **Scope**: **1** commits · **20** files · +403 −65\n- **Previous release**: [`v2.2.7-20261216-1556-72ae4c3-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1556-72ae4c3-beta)\n\n<details>\n<summary>Changed files (20, expand)</summary>\n\n- `core/src/git/mod.rs` — +194 −11\n- `app/src/main/java/com/branchbase/ui/profile/SubPageScreens.kt` — +43 −28\n- `app/src/main/java/com/branchbase/ui/repository/CloneProgressDialog.kt` — +51 −10\n- `docs/specs/local-git-engine-design.md` — +26 −7\n- `docs/specs/VERSION-NOTES.md` — +30 −2\n- `app/src/main/java/com/branchbase/ui/repository/LocalRepoDeepen.kt` — +19 −3\n- `app/src/main/java/com/branchbase/core/RustBridge.kt` — +3 −2\n- `core/Cargo.toml` — +4 −0\n- `version.properties` — +2 −2\n- `app/src/main/res/values/strings.xml` — +3 −0\n- `app/src/main/res/values-ru/strings.xml` — +3 −0\n- `app/src/main/res/values-ko/strings.xml` — +3 −0\n- `app/src/main/res/values-ja/strings.xml` — +3 −0\n- `app/src/main/res/values-id/strings.xml` — +3 −0\n- `app/src/main/res/values-fr/strings.xml` — +3 −0\n- `app/src/main/res/values-es/strings.xml` — +3 −0\n- `app/src/main/res/values-en/strings.xml` — +3 −0\n- `app/src/main/res/values-b+zh+Hant/strings.xml` — +3 −0\n- `app/src/main/res/values-ar/strings.xml` — +3 −0\n- `core/Cargo.lock` — +1 −0\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| Bug fixes | 1 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`e137e6b`](https://github.com/SunsetRNE/Branchbase-Android/commit/e137e6b14572bac46cf289d999f7e94bd0a67e44) Fix clone/deepen cancel hanging forever: set libgit2 server read (60s) and connect (30s) timeouts, check the cancel flag in sideband and checkout callbacks too, and give the progress dialog a \"wait in background\" exit after 10s. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 1 commits",
-        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.2.7-20261216-1556-72ae4c3-beta` → `v2.2.8-20261216-1652-e137e6b-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.7-20261216-1556-72ae4c3-beta...v2.2.8-20261216-1652-e137e6b-beta)\n- **变更范围**：**1** 个提交 · **20** 个文件 · +403 −65\n- **上一发布**：[`v2.2.7-20261216-1556-72ae4c3-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.7-20261216-1556-72ae4c3-beta)\n\n<details>\n<summary>变更文件（20 个，点击展开）</summary>\n\n- `core/src/git/mod.rs` — +194 −11\n- `app/src/main/java/com/branchbase/ui/profile/SubPageScreens.kt` — +43 −28\n- `app/src/main/java/com/branchbase/ui/repository/CloneProgressDialog.kt` — +51 −10\n- `docs/specs/local-git-engine-design.md` — +26 −7\n- `docs/specs/VERSION-NOTES.md` — +30 −2\n- `app/src/main/java/com/branchbase/ui/repository/LocalRepoDeepen.kt` — +19 −3\n- `app/src/main/java/com/branchbase/core/RustBridge.kt` — +3 −2\n- `core/Cargo.toml` — +4 −0\n- `version.properties` — +2 −2\n- `app/src/main/res/values/strings.xml` — +3 −0\n- `app/src/main/res/values-ru/strings.xml` — +3 −0\n- `app/src/main/res/values-ko/strings.xml` — +3 −0\n- `app/src/main/res/values-ja/strings.xml` — +3 −0\n- `app/src/main/res/values-id/strings.xml` — +3 −0\n- `app/src/main/res/values-fr/strings.xml` — +3 −0\n- `app/src/main/res/values-es/strings.xml` — +3 −0\n- `app/src/main/res/values-en/strings.xml` — +3 −0\n- `app/src/main/res/values-b+zh+Hant/strings.xml` — +3 −0\n- `app/src/main/res/values-ar/strings.xml` — +3 −0\n- `core/Cargo.lock` — +1 −0\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 缺陷修复 | 1 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`e137e6b`](https://github.com/SunsetRNE/Branchbase-Android/commit/e137e6b14572bac46cf289d999f7e94bd0a67e44) fix(git,ui): 拉取仓库点取消后不再卡在「正在取消…」（2.2.8 / versionCode 635） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 1 个提交"
+        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.2.8-20261216-1652-e137e6b-beta` → `v2.2.9-20261216-2020-c5ac02c-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.8-20261216-1652-e137e6b-beta...v2.2.9-20261216-2020-c5ac02c-beta)\n- **Scope**: **8** commits · **38** files · +1845 −585\n- **Previous release**: [`v2.2.8-20261216-1652-e137e6b-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.8-20261216-1652-e137e6b-beta)\n\n<details>\n<summary>Changed files (38, expand)</summary>\n\n- `app/src/main/java/com/branchbase/core/RustBridge.kt` — +393 −418\n- `app/src/test/java/com/branchbase/core/AuthGateTest.kt` — +296 −0\n- `app/src/main/java/com/branchbase/core/AuthGate.kt` — +185 −0\n- `docs/specs/auth-chain-design.md` — +179 −0\n- `app/src/test/java/com/branchbase/core/AccountRenewalTest.kt` — +176 −0\n- `docs/specs/VERSION-NOTES.md` — +146 −3\n- `app/src/main/java/com/branchbase/core/AccountRenewal.kt` — +113 −10\n- `app/src/main/java/com/branchbase/core/AccountStore.kt` — +96 −16\n- `app/src/test/java/com/branchbase/core/SingleFlightRefreshTest.kt` — +58 −2\n- `core/src/auth/token.rs` — +0 −58\n- `app/src/main/java/com/branchbase/ui/repository/RepoActions.kt` — +43 −10\n- `core/src/api/web.rs` — +43 −5\n- `core/src/auth/mod.rs` — +5 −39\n- `app/src/main/java/com/branchbase/ui/auth/LoginViewModel.kt` — +26 −6\n- `app/src/main/java/com/branchbase/BranchbaseApp.kt` — +16 −0\n- `app/src/test/java/com/branchbase/core/AccountStatusTest.kt` — +9 −2\n- `app/src/main/java/com/branchbase/ui/profile/AccountsScreen.kt` — +6 −5\n- `app/src/test/java/com/branchbase/core/EngineErrorTest.kt` — +8 −0\n- `app/src/main/java/com/branchbase/core/ApiEvidence.kt` — +6 −2\n- `messages/src/main/java/com/branchbase/messages/source/RequestRenewal.kt` — +5 −2\n- `app/src/main/java/com/branchbase/core/AccountChecks.kt` — +5 −2\n- `core-json/src/main/java/com/branchbase/core/EngineErrorCode.kt` — +4 −0\n- `version.properties` — +2 −2\n- `app/src/main/res/values/strings.xml` — +2 −0\n- `app/src/main/res/values-ru/strings.xml` — +2 −0\n\n> Only the 25 largest files are listed; see the full diff above.\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| New features | 1 |\n| Bug fixes | 5 |\n| Refactoring | 1 |\n| Chores | 1 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`c5ac02c`](https://github.com/SunsetRNE/Branchbase-Android/commit/c5ac02cf23bf017df3148c294ffc167a0a23b4d8) Release preparation for v2.2.9: bumps versionName to 2.2.9 and versionCode to 643, covering the 54 commits (589–643) since the v2.2.0 stable release. — @SunsetRNE\n- [`33f990c`](https://github.com/SunsetRNE/Branchbase-Android/commit/33f990c92c65b5a788b56948880eb33f620b10ae) Validate the web session login state on the read path (new stable WEB_SESSION_EXPIRED code) and add the auth-chain design doc. — @SunsetRNE\n- [`2a8a1b6`](https://github.com/SunsetRNE/Branchbase-Android/commit/2a8a1b652c4f5465ecfb48738da80f5c7981d214) Treat a GitHub 403 as a new \"insufficient permissions\" account status instead of \"token expired\"; only 401 means the token is invalid. — @SunsetRNE\n- [`e16dcd8`](https://github.com/SunsetRNE/Branchbase-Android/commit/e16dcd8de782c47b9824fb9b0fd3bbe16fd3c857) Record \"this token just succeeded\" evidence in the gate wrapper for every token-bearing API call instead of only two entry points. — @SunsetRNE\n- [`4b91282`](https://github.com/SunsetRNE/Branchbase-Android/commit/4b9128270f25c62f14201f3c4043c8cd251c9d8e) Route every token-bearing engine call through a new auth gate that, on a GitHub-shaped 401 or git AUTH_FAILED, renews the token once (single-flight per account) and retries once. — @SunsetRNE\n- [`493b4ae`](https://github.com/SunsetRNE/Branchbase-Android/commit/493b4ae5b218ac8f82371979b5fe7ac1674e4982) Renew on cold start only when the token is due (absolute expires_at recorded when a token is issued or refreshed) instead of burning the one-time refresh token on every launch. — @SunsetRNE\n- [`aba4539`](https://github.com/SunsetRNE/Branchbase-Android/commit/aba4539143b849dcdf27bb06c8eb067189fa2f51) Make session writes compare-and-set on the access token so a stale startup snapshot can no longer overwrite a token that a concurrent refresh or re-login just wrote. — @SunsetRNE\n- [`06b9cb8`](https://github.com/SunsetRNE/Branchbase-Android/commit/06b9cb897ed732ca7129e2a8065ad548446e003d) Remove the unused TokenStore/AuthManager auth facade; its validate() hit github.com/user (the website, not the API) and would have reported any token as valid. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 8 commits",
+        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.2.8-20261216-1652-e137e6b-beta` → `v2.2.9-20261216-2020-c5ac02c-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.2.8-20261216-1652-e137e6b-beta...v2.2.9-20261216-2020-c5ac02c-beta)\n- **变更范围**：**8** 个提交 · **38** 个文件 · +1845 −585\n- **上一发布**：[`v2.2.8-20261216-1652-e137e6b-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.8-20261216-1652-e137e6b-beta)\n\n<details>\n<summary>变更文件（38 个，点击展开）</summary>\n\n- `app/src/main/java/com/branchbase/core/RustBridge.kt` — +393 −418\n- `app/src/test/java/com/branchbase/core/AuthGateTest.kt` — +296 −0\n- `app/src/main/java/com/branchbase/core/AuthGate.kt` — +185 −0\n- `docs/specs/auth-chain-design.md` — +179 −0\n- `app/src/test/java/com/branchbase/core/AccountRenewalTest.kt` — +176 −0\n- `docs/specs/VERSION-NOTES.md` — +146 −3\n- `app/src/main/java/com/branchbase/core/AccountRenewal.kt` — +113 −10\n- `app/src/main/java/com/branchbase/core/AccountStore.kt` — +96 −16\n- `app/src/test/java/com/branchbase/core/SingleFlightRefreshTest.kt` — +58 −2\n- `core/src/auth/token.rs` — +0 −58\n- `app/src/main/java/com/branchbase/ui/repository/RepoActions.kt` — +43 −10\n- `core/src/api/web.rs` — +43 −5\n- `core/src/auth/mod.rs` — +5 −39\n- `app/src/main/java/com/branchbase/ui/auth/LoginViewModel.kt` — +26 −6\n- `app/src/main/java/com/branchbase/BranchbaseApp.kt` — +16 −0\n- `app/src/test/java/com/branchbase/core/AccountStatusTest.kt` — +9 −2\n- `app/src/main/java/com/branchbase/ui/profile/AccountsScreen.kt` — +6 −5\n- `app/src/test/java/com/branchbase/core/EngineErrorTest.kt` — +8 −0\n- `app/src/main/java/com/branchbase/core/ApiEvidence.kt` — +6 −2\n- `messages/src/main/java/com/branchbase/messages/source/RequestRenewal.kt` — +5 −2\n- `app/src/main/java/com/branchbase/core/AccountChecks.kt` — +5 −2\n- `core-json/src/main/java/com/branchbase/core/EngineErrorCode.kt` — +4 −0\n- `version.properties` — +2 −2\n- `app/src/main/res/values/strings.xml` — +2 −0\n- `app/src/main/res/values-ru/strings.xml` — +2 −0\n\n> 仅列出变更最大的 25 个文件，其余见上方「完整对比」。\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 新功能 | 1 |\n| 缺陷修复 | 5 |\n| 重构 | 1 |\n| 杂项 | 1 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`c5ac02c`](https://github.com/SunsetRNE/Branchbase-Android/commit/c5ac02cf23bf017df3148c294ffc167a0a23b4d8) chore(release): v2.2.9 发版准备 —— 收束 589–642 的 beta 线（2.2.9 / versionCode 643） — @SunsetRNE\n- [`33f990c`](https://github.com/SunsetRNE/Branchbase-Android/commit/33f990c92c65b5a788b56948880eb33f620b10ae) fix(web): 网页会话读路径校验登录态，并补上校验链路设计文档（2.2.8 / versionCode 642） — @SunsetRNE\n- [`2a8a1b6`](https://github.com/SunsetRNE/Branchbase-Android/commit/2a8a1b652c4f5465ecfb48738da80f5c7981d214) fix(auth): 403 不再算「令牌已失效」，新增「权限不足」状态（2.2.8 / versionCode 641） — @SunsetRNE\n- [`e16dcd8`](https://github.com/SunsetRNE/Branchbase-Android/commit/e16dcd8de782c47b9824fb9b0fd3bbe16fd3c857) fix(auth): 成功证据改在闸门里记，覆盖全部带令牌的 API 调用（2.2.8 / versionCode 640） — @SunsetRNE\n- [`4b91282`](https://github.com/SunsetRNE/Branchbase-Android/commit/4b9128270f25c62f14201f3c4043c8cd251c9d8e) feat(auth): 统一 401 自愈闸门，所有带令牌的调用被拒后单飞续期并重试一次（2.2.8 / versionCode 639） — @SunsetRNE\n- [`493b4ae`](https://github.com/SunsetRNE/Branchbase-Android/commit/493b4ae5b218ac8f82371979b5fe7ac1674e4982) fix(auth): 冷启动改为按到期时间续期，不再每次启动都消耗一次性 refresh token（2.2.8 / versionCode 638） — @SunsetRNE\n- [`aba4539`](https://github.com/SunsetRNE/Branchbase-Android/commit/aba4539143b849dcdf27bb06c8eb067189fa2f51) fix(auth): 会话写入改为比较后写入，旧快照不再覆盖新令牌（2.2.8 / versionCode 637） — @SunsetRNE\n- [`06b9cb8`](https://github.com/SunsetRNE/Branchbase-Android/commit/06b9cb897ed732ca7129e2a8065ad548446e003d) refactor(auth): 删除失效的令牌校验死代码 —— validate 打的是网页而非 API（2.2.8 / versionCode 636） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 8 个提交"
       },
-      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.8-20261216-1652-e137e6b-beta"
+      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.2.9-20261216-2020-c5ac02c-beta"
     }
   },
   "builds": {
@@ -47,13 +47,13 @@
           "sha256": "cabe205fd4f7c600c5d29dd1b24c472ae8728b929353efed95a75e0153c378b1"
         },
         "prerelease": {
-          "versionCode": 635,
-          "versionName": "2.2.8",
+          "versionCode": 643,
+          "versionName": "2.2.9",
           "minSupported": 0,
-          "release": "v2.2.8-20261216-1652-e137e6b-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.8-20261216-1652-e137e6b-beta/Branchbase-2.2.8-20261216-1652-e137e6b-debug-arm64-v8a.apk",
-          "size": 37763054,
-          "sha256": "839cdb815a556dbfc035d76c0ebb65862f9f0ad1eabad3012838fedc10d5b3de"
+          "release": "v2.2.9-20261216-2020-c5ac02c-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.9-20261216-2020-c5ac02c-beta/Branchbase-2.2.9-20261216-2020-c5ac02c-debug-arm64-v8a.apk",
+          "size": 37781630,
+          "sha256": "48b1e05e989d449d0dee819157ab305a67f43ca5e06005b0eae234f33448635f"
         }
       }
     },
@@ -70,13 +70,13 @@
           "sha256": "2d01c87275a682241141bccd6ab63fb0a8d389b2c9f91ca0dbbae1a7c950ddd9"
         },
         "prerelease": {
-          "versionCode": 635,
-          "versionName": "2.2.8",
+          "versionCode": 643,
+          "versionName": "2.2.9",
           "minSupported": 0,
-          "release": "v2.2.8-20261216-1652-e137e6b-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.8-20261216-1652-e137e6b-beta/Branchbase-2.2.8-20261216-1652-e137e6b-dev-arm64-v8a.apk",
-          "size": 36891583,
-          "sha256": "968c8dd26976bd36132146ad3c1ef0012089666a283721e16ef3386aa6e60963"
+          "release": "v2.2.9-20261216-2020-c5ac02c-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.9-20261216-2020-c5ac02c-beta/Branchbase-2.2.9-20261216-2020-c5ac02c-dev-arm64-v8a.apk",
+          "size": 36910163,
+          "sha256": "1bd3079cf71fe720a0095e44eaa7a25eb858ad79e9a31f291c8da948aac7969b"
         }
       }
     },
@@ -93,13 +93,13 @@
           "sha256": "077922c83a73097e3c4003d6541e5ab554b3db502abd477627b15032fbbba5fb"
         },
         "prerelease": {
-          "versionCode": 635,
-          "versionName": "2.2.8",
+          "versionCode": 643,
+          "versionName": "2.2.9",
           "minSupported": 0,
-          "release": "v2.2.8-20261216-1652-e137e6b-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.8-20261216-1652-e137e6b-beta/Branchbase-2.2.8-20261216-1652-e137e6b-test-arm64-v8a.apk",
-          "size": 36891587,
-          "sha256": "e21912d34f5a2fda7bdce1333755a3dd62c191389fb02d02eca3b9ad898f499b"
+          "release": "v2.2.9-20261216-2020-c5ac02c-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.9-20261216-2020-c5ac02c-beta/Branchbase-2.2.9-20261216-2020-c5ac02c-test-arm64-v8a.apk",
+          "size": 36910167,
+          "sha256": "9b00544c4f59a0902b45c3f98234f89a28e1bae801bf5f3e9b8141e8cad462a1"
         }
       }
     },
@@ -116,13 +116,13 @@
           "sha256": "679cd3be8c8b8db60c9b9cbe5bb5d19b972522dff87051d3a1b462de2dfb31d5"
         },
         "prerelease": {
-          "versionCode": 635,
-          "versionName": "2.2.8",
+          "versionCode": 643,
+          "versionName": "2.2.9",
           "minSupported": 0,
-          "release": "v2.2.8-20261216-1652-e137e6b-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.8-20261216-1652-e137e6b-beta/Branchbase-2.2.8-20261216-1652-e137e6b-perfBeta-arm64-v8a.apk",
-          "size": 19774002,
-          "sha256": "03f8e8c2451681e874b5644397b05ab51f5e51cbbacf0fd99122d9fcbcdc608e"
+          "release": "v2.2.9-20261216-2020-c5ac02c-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.2.9-20261216-2020-c5ac02c-beta/Branchbase-2.2.9-20261216-2020-c5ac02c-perfBeta-arm64-v8a.apk",
+          "size": 19759810,
+          "sha256": "c9ddac9a8a62140d3a307a2e6e48a8387afea39ded16bc5b989a483633e50833"
         }
       }
     }
