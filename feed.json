@@ -128,5 +128,26 @@
     }
   },
   "announcements": [],
-  "events": []
+  "events": [
+  {
+    "id": "test-event-20261216",
+    "title": {
+      "zh": "测试事件：通知与弹窗",
+      "en": "Test event: notification and dialog"
+    },
+    "body": {
+      "zh": "这是一条**测试事件**，用来验证「重大事件推送」的系统通知与点开后的详情弹窗（批次 5）。\n\n- 通知的标题与正文取自清单里的这段文字\n- 点通知进 App 会弹出这个详情\n- 「了解更多」交给系统浏览器打开\n\n验证完会从清单里删掉。",
+      "en": "This is a **test event** for verifying major-event notifications and the detail dialog that opens when you tap one (batch 5).\n\n- The notification title and body come from this text\n- Tapping the notification opens the app and shows this dialog\n- \"Learn more\" opens the link in your browser\n\nIt will be removed from the feed once verified."
+    },
+    "at": "2026-12-16T10:50:00+08:00",
+    "until": "2026-12-18T12:00:00+08:00",
+    "packages": [
+      "com.branchbase.beta",
+      "com.branchbase.dev",
+      "com.branchbase.test",
+      "com.branchbase.perf"
+    ],
+    "url": "https://github.com/SunsetRNE/Branchbase-Android"
+  }
+  ]
 }
