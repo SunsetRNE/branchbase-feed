@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-21T14:55:03+08:00",
+  "updatedAt": "2026-12-22T18:17:01+08:00",
   "releases": {
     "v2.3.0": {
       "publishedAt": "2026-12-16T12:58:43Z",
@@ -10,13 +10,13 @@
       },
       "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.0"
     },
-    "v2.3.2-20261221-1443-da67404-beta": {
-      "publishedAt": "2026-12-21T06:54:56Z",
+    "v2.3.3-20261222-1802-6153116-beta": {
+      "publishedAt": "2026-12-22T10:16:53Z",
       "notes": {
-        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.3.2-20261221-1414-4ab47f5-beta` → `v2.3.2-20261221-1443-da67404-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.2-20261221-1414-4ab47f5-beta...v2.3.2-20261221-1443-da67404-beta)\n- **Scope**: **1** commits · **4** files · +50 −42\n- **Previous release**: [`v2.3.2-20261221-1414-4ab47f5-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.2-20261221-1414-4ab47f5-beta)\n\n<details>\n<summary>Changed files (4, expand)</summary>\n\n- `README.md` — +18 −23\n- `README.zh.md` — +11 −16\n- `docs/specs/VERSION-NOTES.md` — +20 −2\n- `version.properties` — +1 −1\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| Documentation | 1 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`da67404`](https://github.com/SunsetRNE/Branchbase-Android/commit/da67404786e461bed70dee0f7cad3b30d52f13f5) Replaces the \"read this first\" section in both READMEs: as of v2.3.2 the project is still a makeshift, half-finished build that needs feedback from everyday use and device data, followed by four known next steps (localization stalled, glass side-rail fallback undecided, a possible in-house editor engine, ongoing interaction and UI polish). — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 1 commits",
-        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.3.2-20261221-1414-4ab47f5-beta` → `v2.3.2-20261221-1443-da67404-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.2-20261221-1414-4ab47f5-beta...v2.3.2-20261221-1443-da67404-beta)\n- **变更范围**：**1** 个提交 · **4** 个文件 · +50 −42\n- **上一发布**：[`v2.3.2-20261221-1414-4ab47f5-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.2-20261221-1414-4ab47f5-beta)\n\n<details>\n<summary>变更文件（4 个，点击展开）</summary>\n\n- `README.md` — +18 −23\n- `README.zh.md` — +11 −16\n- `docs/specs/VERSION-NOTES.md` — +20 −2\n- `version.properties` — +1 −1\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 文档 | 1 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`da67404`](https://github.com/SunsetRNE/Branchbase-Android/commit/da67404786e461bed70dee0f7cad3b30d52f13f5) docs(readme): 「先看这一条」换成新文案 —— 截至 2.3.2 仍是半成品 + 四条已知计划（2.3.2 / versionCode 711） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 1 个提交"
+        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.3.2-20261221-1443-da67404-beta` → `v2.3.3-20261222-1802-6153116-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.2-20261221-1443-da67404-beta...v2.3.3-20261222-1802-6153116-beta)\n- **Scope**: **1** commits · **12** files · +1101 −197\n- **Previous release**: [`v2.3.2-20261221-1443-da67404-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.2-20261221-1443-da67404-beta)\n\n<details>\n<summary>Changed files (12, expand)</summary>\n\n- `ui-kit/src/main/java/com/branchbase/uikit/loading/BranchPullToRefresh.kt` — +469 −0\n- `ui-kit/src/main/java/com/branchbase/uikit/loading/BranchGlyph.kt` — +257 −0\n- `ui-kit/src/test/java/com/branchbase/uikit/loading/BranchPullToRefreshTest.kt` — +161 −0\n- `app/src/main/java/com/branchbase/ui/auth/LoginComponents.kt` — +2 −151\n- `messages/src/main/java/com/branchbase/messages/ui/NotificationScreen.kt` — +52 −42\n- `ui-kit/src/test/java/com/branchbase/uikit/loading/BranchGlyphPaintTest.kt` — +91 −0\n- `docs/specs/VERSION-NOTES.md` — +25 −2\n- `docs/specs/ui-design.md` — +25 −0\n- `ui-kit/build.gradle.kts` — +14 −0\n- `version.properties` — +2 −2\n- `app/src/main/java/com/branchbase/ui/auth/BrandMoment.kt` — +2 −0\n- `app/src/main/java/com/branchbase/ui/auth/LoginScreens.kt` — +1 −0\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| New features | 1 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`6153116`](https://github.com/SunsetRNE/Branchbase-Android/commit/61531160a7b2af7b98ecf6587a38f1d040a3027c) Replace the pull-to-refresh indicator with the Branchbase branch-glyph indicator: the list is pushed down by a gap that tracks the finger 1:1; the in-app message stream page is the first pilot. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 1 commits",
+        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.3.2-20261221-1443-da67404-beta` → `v2.3.3-20261222-1802-6153116-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.2-20261221-1443-da67404-beta...v2.3.3-20261222-1802-6153116-beta)\n- **变更范围**：**1** 个提交 · **12** 个文件 · +1101 −197\n- **上一发布**：[`v2.3.2-20261221-1443-da67404-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.2-20261221-1443-da67404-beta)\n\n<details>\n<summary>变更文件（12 个，点击展开）</summary>\n\n- `ui-kit/src/main/java/com/branchbase/uikit/loading/BranchPullToRefresh.kt` — +469 −0\n- `ui-kit/src/main/java/com/branchbase/uikit/loading/BranchGlyph.kt` — +257 −0\n- `ui-kit/src/test/java/com/branchbase/uikit/loading/BranchPullToRefreshTest.kt` — +161 −0\n- `app/src/main/java/com/branchbase/ui/auth/LoginComponents.kt` — +2 −151\n- `messages/src/main/java/com/branchbase/messages/ui/NotificationScreen.kt` — +52 −42\n- `ui-kit/src/test/java/com/branchbase/uikit/loading/BranchGlyphPaintTest.kt` — +91 −0\n- `docs/specs/VERSION-NOTES.md` — +25 −2\n- `docs/specs/ui-design.md` — +25 −0\n- `ui-kit/build.gradle.kts` — +14 −0\n- `version.properties` — +2 −2\n- `app/src/main/java/com/branchbase/ui/auth/BrandMoment.kt` — +2 −0\n- `app/src/main/java/com/branchbase/ui/auth/LoginScreens.kt` — +1 −0\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 新功能 | 1 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`6153116`](https://github.com/SunsetRNE/Branchbase-Android/commit/61531160a7b2af7b98ecf6587a38f1d040a3027c) feat(messages): 下拉刷新换成 Branchbase 分支字形指示器 —— 间隙推开列表、1:1 跟手（2.3.3 / versionCode 712） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 1 个提交"
       },
-      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.2-20261221-1443-da67404-beta"
+      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.3-20261222-1802-6153116-beta"
     }
   },
   "builds": {
@@ -47,13 +47,13 @@
           "sha256": "60c441a2a3d9584b5b670a7fbc98535a032aa35721954875d70e2b410eb15c66"
         },
         "prerelease": {
-          "versionCode": 711,
-          "versionName": "2.3.2",
+          "versionCode": 712,
+          "versionName": "2.3.3",
           "minSupported": 0,
-          "release": "v2.3.2-20261221-1443-da67404-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.2-20261221-1443-da67404-beta/Branchbase-2.3.2-20261221-1443-da67404-debug-arm64-v8a.apk",
-          "size": 38194226,
-          "sha256": "ed96f96e40c0447cdd93f0f0f7378c209513e1648f841befbf5c149b8f04070d"
+          "release": "v2.3.3-20261222-1802-6153116-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261222-1802-6153116-beta/Branchbase-2.3.3-20261222-1802-6153116-debug-arm64-v8a.apk",
+          "size": 38210602,
+          "sha256": "1d8c668820a23cfd1af35eba2d2cb14d218ee456a6b5dc83d6d2e89db5111b18"
         }
       }
     },
@@ -70,13 +70,13 @@
           "sha256": "6e73be17b4750080577990154631964e40a974ca796b1dccffc389a833dc41ce"
         },
         "prerelease": {
-          "versionCode": 711,
-          "versionName": "2.3.2",
+          "versionCode": 712,
+          "versionName": "2.3.3",
           "minSupported": 0,
-          "release": "v2.3.2-20261221-1443-da67404-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.2-20261221-1443-da67404-beta/Branchbase-2.3.2-20261221-1443-da67404-dev-arm64-v8a.apk",
-          "size": 37322763,
-          "sha256": "6a328fad3f3fc31f173727a766de5a5b3e8f822901c4eb2be299a98a3c702f36"
+          "release": "v2.3.3-20261222-1802-6153116-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261222-1802-6153116-beta/Branchbase-2.3.3-20261222-1802-6153116-dev-arm64-v8a.apk",
+          "size": 37355523,
+          "sha256": "9e09d542dc7ffc49acc71fb68c2225d383701758fe0dd71735986cabfb9b6d52"
         }
       }
     },
@@ -93,13 +93,13 @@
           "sha256": "e16c8d29b889b79cced7c29b47074d61625bfcfc3a206c46d1c9738033e22c4b"
         },
         "prerelease": {
-          "versionCode": 711,
-          "versionName": "2.3.2",
+          "versionCode": 712,
+          "versionName": "2.3.3",
           "minSupported": 0,
-          "release": "v2.3.2-20261221-1443-da67404-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.2-20261221-1443-da67404-beta/Branchbase-2.3.2-20261221-1443-da67404-test-arm64-v8a.apk",
-          "size": 37322759,
-          "sha256": "08a637128a3a66a03df3e98a2b070322a1cc9748b9f47d6e9ac7ed33f15187b3"
+          "release": "v2.3.3-20261222-1802-6153116-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261222-1802-6153116-beta/Branchbase-2.3.3-20261222-1802-6153116-test-arm64-v8a.apk",
+          "size": 37355523,
+          "sha256": "da611f0ac34e5b2e8c91c06655890a68ee7ad6253bde19e8b8d5f6293ec0a391"
         }
       }
     },
@@ -116,13 +116,13 @@
           "sha256": "3843bcc4a42f6e32acd4dfbd2bfb3b6ef8e59f33adbed8d631dcccfb47e0fe88"
         },
         "prerelease": {
-          "versionCode": 711,
-          "versionName": "2.3.2",
+          "versionCode": 712,
+          "versionName": "2.3.3",
           "minSupported": 0,
-          "release": "v2.3.2-20261221-1443-da67404-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.2-20261221-1443-da67404-beta/Branchbase-2.3.2-20261221-1443-da67404-perfBeta-arm64-v8a.apk",
-          "size": 19935830,
-          "sha256": "d3f722aa26cc6d6c3ce4737b0f218513404db719925d4ab3eb549125ed914b9b"
+          "release": "v2.3.3-20261222-1802-6153116-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261222-1802-6153116-beta/Branchbase-2.3.3-20261222-1802-6153116-perfBeta-arm64-v8a.apk",
+          "size": 19935826,
+          "sha256": "9cb82cf1bdb66517ed666a34a3dc15dde4ded7247989b450aa0a429392752690"
         }
       }
     }
