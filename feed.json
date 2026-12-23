@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-23T05:31:09+08:00",
+  "updatedAt": "2026-12-23T11:09:06+08:00",
   "releases": {
     "v2.3.0": {
       "publishedAt": "2026-12-16T12:58:43Z",
@@ -10,13 +10,13 @@
       },
       "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.0"
     },
-    "v2.3.3-20261223-0518-91c5f63-beta": {
-      "publishedAt": "2026-12-22T21:31:02Z",
+    "v2.3.3-20261223-0637-a4af83b-beta": {
+      "publishedAt": "2026-12-23T03:09:00Z",
       "notes": {
-        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.3.3-20261222-1913-66805c1-beta` → `v2.3.3-20261223-0518-91c5f63-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.3-20261222-1913-66805c1-beta...v2.3.3-20261223-0518-91c5f63-beta)\n- **Scope**: **2** commits · **13** files · +97 −70\n- **Previous release**: [`v2.3.3-20261222-1913-66805c1-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.3-20261222-1913-66805c1-beta)\n\n<details>\n<summary>Changed files (13, expand)</summary>\n\n- `docs/specs/VERSION-NOTES.md` — +44 −16\n- `.agents/skills/branchbase-device-verify/SKILL.md` — +14 −16\n- `PLAN.md` — +10 −14\n- `.agents/skills/branchbase-build-release/SKILL.md` — +9 −7\n- `.agents/skills/branchbase-version-bump/SKILL.md` — +5 −5\n- `.agents/skills/branchbase-core-rust/SKILL.md` — +3 −3\n- `docs/specs/prototypes/home-todo-empty.md` — +2 −2\n- `.agents/skills/branchbase-ui/SKILL.md` — +2 −2\n- `.agents/skills/branchbase-modules/SKILL.md` — +2 −2\n- `AGENTS.md` — +2 −1\n- `docs/archive/README.md` — +2 −0\n- `version.properties` — +1 −1\n- `.agents/skills/branchbase-style/SKILL.md` — +1 −1\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| Documentation | 2 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`91c5f63`](https://github.com/SunsetRNE/Branchbase-Android/commit/91c5f63a951b1c72570df268cbca61332172ad37) Fix hard errors in the docs: ten broken links to the version archive, version-rule text carrying numbers that go stale on every commit, and two prototype links pointing at files that have since moved. — @SunsetRNE\n- [`905d397`](https://github.com/SunsetRNE/Branchbase-Android/commit/905d3975b2f4bebb7704a79d1d9191aeda699ae3) Make the checked-in rule files machine-neutral: drop the assertions that only held on the old 1 GB proot machine, keep the build discipline and point machine-specific syntax at the local notes; fix the stale Gradle variant names in three skills. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 2 commits",
-        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.3.3-20261222-1913-66805c1-beta` → `v2.3.3-20261223-0518-91c5f63-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.3-20261222-1913-66805c1-beta...v2.3.3-20261223-0518-91c5f63-beta)\n- **变更范围**：**2** 个提交 · **13** 个文件 · +97 −70\n- **上一发布**：[`v2.3.3-20261222-1913-66805c1-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.3-20261222-1913-66805c1-beta)\n\n<details>\n<summary>变更文件（13 个，点击展开）</summary>\n\n- `docs/specs/VERSION-NOTES.md` — +44 −16\n- `.agents/skills/branchbase-device-verify/SKILL.md` — +14 −16\n- `PLAN.md` — +10 −14\n- `.agents/skills/branchbase-build-release/SKILL.md` — +9 −7\n- `.agents/skills/branchbase-version-bump/SKILL.md` — +5 −5\n- `.agents/skills/branchbase-core-rust/SKILL.md` — +3 −3\n- `docs/specs/prototypes/home-todo-empty.md` — +2 −2\n- `.agents/skills/branchbase-ui/SKILL.md` — +2 −2\n- `.agents/skills/branchbase-modules/SKILL.md` — +2 −2\n- `AGENTS.md` — +2 −1\n- `docs/archive/README.md` — +2 −0\n- `version.properties` — +1 −1\n- `.agents/skills/branchbase-style/SKILL.md` — +1 −1\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 文档 | 2 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`91c5f63`](https://github.com/SunsetRNE/Branchbase-Android/commit/91c5f63a951b1c72570df268cbca61332172ad37) docs: 修资料库里的硬错 —— 断链、会过期的版本数字、搬走的文件路径（2.3.3 / versionCode 715） — @SunsetRNE\n- [`905d397`](https://github.com/SunsetRNE/Branchbase-Android/commit/905d3975b2f4bebb7704a79d1d9191aeda699ae3) docs(rules): 入库规则文件改成机器中立 —— 删掉只对旧机成立的断言（2.3.3 / versionCode 714） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 2 个提交"
+        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.3.3-20261223-0518-91c5f63-beta` → `v2.3.3-20261223-0637-a4af83b-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.3-20261223-0518-91c5f63-beta...v2.3.3-20261223-0637-a4af83b-beta)\n- **Scope**: **1** commits · **25** files · +1495 −19\n- **Previous release**: [`v2.3.3-20261223-0518-91c5f63-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.3-20261223-0518-91c5f63-beta)\n\n<details>\n<summary>Changed files (25, expand)</summary>\n\n- `app/src/main/java/com/branchbase/ui/repository/IssueFilterPanel.kt` — +719 −0\n- `feature-browse/src/main/java/com/branchbase/ui/repository/IssueFilter.kt` — +193 −0\n- `feature-browse/src/test/java/com/branchbase/ui/repository/IssueFilterTest.kt` — +155 −0\n- `feature-browse/src/test/java/com/branchbase/ui/repository/IssueListParseTest.kt` — +88 −0\n- `feature-browse/src/main/java/com/branchbase/ui/repository/RepositoryModels.kt` — +53 −4\n- `app/src/main/java/com/branchbase/ui/repository/RepositoryListScreens.kt` — +26 −8\n- `app/src/main/java/com/branchbase/ui/repository/RepositoryScreen.kt` — +29 −1\n- `feature-browse/src/main/java/com/branchbase/ui/repository/ListRows.kt` — +27 −0\n- `docs/specs/VERSION-NOTES.md` — +22 −2\n- `app/src/main/res/values/strings.xml` — +15 −0\n- `app/src/main/res/values-ru/strings.xml` — +15 −0\n- `app/src/main/res/values-ko/strings.xml` — +15 −0\n- `app/src/main/res/values-ja/strings.xml` — +15 −0\n- `app/src/main/res/values-id/strings.xml` — +15 −0\n- `app/src/main/res/values-fr/strings.xml` — +15 −0\n- `app/src/main/res/values-es/strings.xml` — +15 −0\n- `app/src/main/res/values-en/strings.xml` — +15 −0\n- `app/src/main/res/values-b+zh+Hant/strings.xml` — +15 −0\n- `app/src/main/res/values-ar/strings.xml` — +15 −0\n- `tools/i18n/strings.tsv` — +11 −0\n- `app/src/test/java/com/branchbase/ui/repository/RepoTopBarTest.kt` — +8 −1\n- `app/src/test/java/com/branchbase/ui/navigation/ImeInsetsTest.kt` — +7 −1\n- `app/src/main/java/com/branchbase/cache/ListCache.kt` — +4 −0\n- `app/src/test/java/com/branchbase/ui/repository/LocalEntryCreateTest.kt` — +2 −1\n- `version.properties` — +1 −1\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| New features | 1 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`a4af83b`](https://github.com/SunsetRNE/Branchbase-Android/commit/a4af83b7f6aac2a4ffac80b1030e1f7d69727a5b) Add a filter button and popover to the issues tab (state with counts, author, labels, sort and order); Active and \"no labels\" use the search API, everything else uses the REST list endpoint. — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 1 commits",
+        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.3.3-20261223-0518-91c5f63-beta` → `v2.3.3-20261223-0637-a4af83b-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.3-20261223-0518-91c5f63-beta...v2.3.3-20261223-0637-a4af83b-beta)\n- **变更范围**：**1** 个提交 · **25** 个文件 · +1495 −19\n- **上一发布**：[`v2.3.3-20261223-0518-91c5f63-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.3-20261223-0518-91c5f63-beta)\n\n<details>\n<summary>变更文件（25 个，点击展开）</summary>\n\n- `app/src/main/java/com/branchbase/ui/repository/IssueFilterPanel.kt` — +719 −0\n- `feature-browse/src/main/java/com/branchbase/ui/repository/IssueFilter.kt` — +193 −0\n- `feature-browse/src/test/java/com/branchbase/ui/repository/IssueFilterTest.kt` — +155 −0\n- `feature-browse/src/test/java/com/branchbase/ui/repository/IssueListParseTest.kt` — +88 −0\n- `feature-browse/src/main/java/com/branchbase/ui/repository/RepositoryModels.kt` — +53 −4\n- `app/src/main/java/com/branchbase/ui/repository/RepositoryListScreens.kt` — +26 −8\n- `app/src/main/java/com/branchbase/ui/repository/RepositoryScreen.kt` — +29 −1\n- `feature-browse/src/main/java/com/branchbase/ui/repository/ListRows.kt` — +27 −0\n- `docs/specs/VERSION-NOTES.md` — +22 −2\n- `app/src/main/res/values/strings.xml` — +15 −0\n- `app/src/main/res/values-ru/strings.xml` — +15 −0\n- `app/src/main/res/values-ko/strings.xml` — +15 −0\n- `app/src/main/res/values-ja/strings.xml` — +15 −0\n- `app/src/main/res/values-id/strings.xml` — +15 −0\n- `app/src/main/res/values-fr/strings.xml` — +15 −0\n- `app/src/main/res/values-es/strings.xml` — +15 −0\n- `app/src/main/res/values-en/strings.xml` — +15 −0\n- `app/src/main/res/values-b+zh+Hant/strings.xml` — +15 −0\n- `app/src/main/res/values-ar/strings.xml` — +15 −0\n- `tools/i18n/strings.tsv` — +11 −0\n- `app/src/test/java/com/branchbase/ui/repository/RepoTopBarTest.kt` — +8 −1\n- `app/src/test/java/com/branchbase/ui/navigation/ImeInsetsTest.kt` — +7 −1\n- `app/src/main/java/com/branchbase/cache/ListCache.kt` — +4 −0\n- `app/src/test/java/com/branchbase/ui/repository/LocalEntryCreateTest.kt` — +2 −1\n- `version.properties` — +1 −1\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 新功能 | 1 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`a4af83b`](https://github.com/SunsetRNE/Branchbase-Android/commit/a4af83b7f6aac2a4ffac80b1030e1f7d69727a5b) feat(issues): 右上角加筛选入口与浮窗 —— 状态 / 作者 / 标签 / 排序（2.3.3 / versionCode 716） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 1 个提交"
       },
-      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.3-20261223-0518-91c5f63-beta"
+      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.3-20261223-0637-a4af83b-beta"
     }
   },
   "builds": {
@@ -47,13 +47,13 @@
           "sha256": "60c441a2a3d9584b5b670a7fbc98535a032aa35721954875d70e2b410eb15c66"
         },
         "prerelease": {
-          "versionCode": 715,
+          "versionCode": 716,
           "versionName": "2.3.3",
           "minSupported": 0,
-          "release": "v2.3.3-20261223-0518-91c5f63-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261223-0518-91c5f63-beta/Branchbase-2.3.3-20261223-0518-91c5f63-debug-arm64-v8a.apk",
-          "size": 38210606,
-          "sha256": "62fb414228e15703217eaf95cec8b271f5b4046bb5f699c32047ae1a075d8988"
+          "release": "v2.3.3-20261223-0637-a4af83b-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261223-0637-a4af83b-beta/Branchbase-2.3.3-20261223-0637-a4af83b-debug-arm64-v8a.apk",
+          "size": 38303382,
+          "sha256": "af2da6135e64818e8406c19ed223db680cc10b882e1132b7d79f682beed3fc18"
         }
       }
     },
@@ -70,13 +70,13 @@
           "sha256": "6e73be17b4750080577990154631964e40a974ca796b1dccffc389a833dc41ce"
         },
         "prerelease": {
-          "versionCode": 715,
+          "versionCode": 716,
           "versionName": "2.3.3",
           "minSupported": 0,
-          "release": "v2.3.3-20261223-0518-91c5f63-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261223-0518-91c5f63-beta/Branchbase-2.3.3-20261223-0518-91c5f63-dev-arm64-v8a.apk",
-          "size": 37355527,
-          "sha256": "a633a1cb3ed9d33336b0654dff3312b2ca841c8a9ecb18c32fcc106c28a17475"
+          "release": "v2.3.3-20261223-0637-a4af83b-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261223-0637-a4af83b-beta/Branchbase-2.3.3-20261223-0637-a4af83b-dev-arm64-v8a.apk",
+          "size": 37431923,
+          "sha256": "4df5c78692d394dbe8bd6f7df08dc315a766d9b2ea7b395ba6eabb048c91aff4"
         }
       }
     },
@@ -93,13 +93,13 @@
           "sha256": "e16c8d29b889b79cced7c29b47074d61625bfcfc3a206c46d1c9738033e22c4b"
         },
         "prerelease": {
-          "versionCode": 715,
+          "versionCode": 716,
           "versionName": "2.3.3",
           "minSupported": 0,
-          "release": "v2.3.3-20261223-0518-91c5f63-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261223-0518-91c5f63-beta/Branchbase-2.3.3-20261223-0518-91c5f63-test-arm64-v8a.apk",
-          "size": 37355523,
-          "sha256": "015241697414a576ff245def9ad309cb874a925889269f99ae1bde157b323c3e"
+          "release": "v2.3.3-20261223-0637-a4af83b-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261223-0637-a4af83b-beta/Branchbase-2.3.3-20261223-0637-a4af83b-test-arm64-v8a.apk",
+          "size": 37431919,
+          "sha256": "46876c6cf55b539ecc7710568af16712115cd9ca5138816e837bdd859dc46b53"
         }
       }
     },
@@ -116,13 +116,13 @@
           "sha256": "3843bcc4a42f6e32acd4dfbd2bfb3b6ef8e59f33adbed8d631dcccfb47e0fe88"
         },
         "prerelease": {
-          "versionCode": 715,
+          "versionCode": 716,
           "versionName": "2.3.3",
           "minSupported": 0,
-          "release": "v2.3.3-20261223-0518-91c5f63-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261223-0518-91c5f63-beta/Branchbase-2.3.3-20261223-0518-91c5f63-perfBeta-arm64-v8a.apk",
-          "size": 19935830,
-          "sha256": "2819e0526285c508dc6ce7e0e0a68f0a91f59f8d369494e58ad8ce723c8ceaf4"
+          "release": "v2.3.3-20261223-0637-a4af83b-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.3-20261223-0637-a4af83b-beta/Branchbase-2.3.3-20261223-0637-a4af83b-perfBeta-arm64-v8a.apk",
+          "size": 19963270,
+          "sha256": "d90ea84bb77045b22ebf8eb2b22cad0b3866676320abcdd429d94f655053c4bd"
         }
       }
     }
