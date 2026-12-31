@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updatedAt": "2026-12-31T14:19:21+08:00",
+  "updatedAt": "2026-12-31T18:24:26+08:00",
   "releases": {
     "v2.3.0": {
       "publishedAt": "2026-12-16T12:58:43Z",
@@ -10,13 +10,13 @@
       },
       "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.0"
     },
-    "v2.3.7-20261231-1400-3e5cb0d-beta": {
-      "publishedAt": "2026-12-31T06:19:02Z",
+    "v2.3.7-20261231-1811-0c083c6-beta": {
+      "publishedAt": "2026-12-31T10:24:02Z",
       "notes": {
-        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.3.7-20261231-0527-deabc6d-beta` → `v2.3.7-20261231-1400-3e5cb0d-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.7-20261231-0527-deabc6d-beta...v2.3.7-20261231-1400-3e5cb0d-beta)\n- **Scope**: **1** commits · **19** files · +1025 −28\n- **Previous release**: [`v2.3.7-20261231-0527-deabc6d-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.7-20261231-0527-deabc6d-beta)\n\n<details>\n<summary>Changed files (19, expand)</summary>\n\n- `terminal/src/main/java/com/branchbase/terminal/TerminalKeyRow.kt` — +474 −0\n- `app/src/test/java/com/branchbase/terminal/ExtraKeysTest.kt` — +118 −0\n- `app/src/test/java/com/branchbase/terminal/StickyModifiersTest.kt` — +115 −0\n- `terminal/src/main/java/com/branchbase/terminal/TerminalActivity.kt` — +64 −22\n- `terminal/src/main/java/com/branchbase/terminal/StickyModifiers.kt` — +85 −0\n- `terminal/src/main/java/com/branchbase/terminal/ExtraKeys.kt` — +71 −0\n- `docs/specs/terminal-design.md` — +61 −4\n- `docs/specs/VERSION-NOTES.md` — +26 −1\n- `version.properties` — +1 −1\n- `terminal/src/main/res/values/strings.xml` — +1 −0\n- `terminal/src/main/res/values-ru/strings.xml` — +1 −0\n- `terminal/src/main/res/values-ko/strings.xml` — +1 −0\n- `terminal/src/main/res/values-ja/strings.xml` — +1 −0\n- `terminal/src/main/res/values-id/strings.xml` — +1 −0\n- `terminal/src/main/res/values-fr/strings.xml` — +1 −0\n- `terminal/src/main/res/values-es/strings.xml` — +1 −0\n- `terminal/src/main/res/values-en/strings.xml` — +1 −0\n- `terminal/src/main/res/values-b+zh+Hant/strings.xml` — +1 −0\n- `terminal/src/main/res/values-ar/strings.xml` — +1 −0\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| New features | 1 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`3e5cb0d`](https://github.com/SunsetRNE/Branchbase-Android/commit/3e5cb0d0320725355074be4f5c58e1a269ce302f) Terminal extra key row: 16 keys the soft keyboard lacks (sticky Ctrl/Alt, hold-to-repeat), routed through termlib's own key handling; tap the terminal to bring back the soft keyboard; draggable key panel when the landscape keyboard floats — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 1 commits",
-        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.3.7-20261231-0527-deabc6d-beta` → `v2.3.7-20261231-1400-3e5cb0d-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.7-20261231-0527-deabc6d-beta...v2.3.7-20261231-1400-3e5cb0d-beta)\n- **变更范围**：**1** 个提交 · **19** 个文件 · +1025 −28\n- **上一发布**：[`v2.3.7-20261231-0527-deabc6d-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.7-20261231-0527-deabc6d-beta)\n\n<details>\n<summary>变更文件（19 个，点击展开）</summary>\n\n- `terminal/src/main/java/com/branchbase/terminal/TerminalKeyRow.kt` — +474 −0\n- `app/src/test/java/com/branchbase/terminal/ExtraKeysTest.kt` — +118 −0\n- `app/src/test/java/com/branchbase/terminal/StickyModifiersTest.kt` — +115 −0\n- `terminal/src/main/java/com/branchbase/terminal/TerminalActivity.kt` — +64 −22\n- `terminal/src/main/java/com/branchbase/terminal/StickyModifiers.kt` — +85 −0\n- `terminal/src/main/java/com/branchbase/terminal/ExtraKeys.kt` — +71 −0\n- `docs/specs/terminal-design.md` — +61 −4\n- `docs/specs/VERSION-NOTES.md` — +26 −1\n- `version.properties` — +1 −1\n- `terminal/src/main/res/values/strings.xml` — +1 −0\n- `terminal/src/main/res/values-ru/strings.xml` — +1 −0\n- `terminal/src/main/res/values-ko/strings.xml` — +1 −0\n- `terminal/src/main/res/values-ja/strings.xml` — +1 −0\n- `terminal/src/main/res/values-id/strings.xml` — +1 −0\n- `terminal/src/main/res/values-fr/strings.xml` — +1 −0\n- `terminal/src/main/res/values-es/strings.xml` — +1 −0\n- `terminal/src/main/res/values-en/strings.xml` — +1 −0\n- `terminal/src/main/res/values-b+zh+Hant/strings.xml` — +1 −0\n- `terminal/src/main/res/values-ar/strings.xml` — +1 −0\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 新功能 | 1 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`3e5cb0d`](https://github.com/SunsetRNE/Branchbase-Android/commit/3e5cb0d0320725355074be4f5c58e1a269ce302f) feat(terminal): 终端额外按键行 —— 软键盘没有的键、点终端呼出键盘、横屏可拖动面板（2.3.7 / versionCode 847） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 1 个提交"
+        "en": "> This English section and the Chinese section below are both complete; the Chinese section is authoritative.\n\n**Branchbase** — a third-party GitHub client for Android (Jetpack Compose UI over a Rust core).\n\n| Channel | Package | Signing | Notes |\n|---|---|---|---|\n| Stable | `com.branchbase` | release key | non-prerelease releases |\n| Beta | `com.branchbase.beta` | shared beta key | pre-releases |\n| Dev | `com.branchbase.dev` | shared beta key | installs side by side |\n| Test | `com.branchbase.test` | shared beta key | installs side by side |\n\n- Docs: [README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [specs, Chinese, authoritative](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- License: MIT.\n\n### Code change references\n\n- **Full diff**: [`v2.3.7-20261231-1400-3e5cb0d-beta` → `v2.3.7-20261231-1811-0c083c6-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.7-20261231-1400-3e5cb0d-beta...v2.3.7-20261231-1811-0c083c6-beta)\n- **Scope**: **3** commits · **9** files · +1003 −67\n- **Previous release**: [`v2.3.7-20261231-1400-3e5cb0d-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.7-20261231-1400-3e5cb0d-beta)\n\n<details>\n<summary>Changed files (9, expand)</summary>\n\n- `app/src/test/java/com/branchbase/terminal/OutputGateTest.kt` — +281 −0\n- `app/src/test/java/com/branchbase/terminal/PromptEraseRestorerTest.kt` — +181 −33\n- `terminal/src/main/java/com/branchbase/terminal/OutputGate.kt` — +177 −0\n- `terminal/src/main/java/com/branchbase/terminal/PromptEraseRestorer.kt` — +135 −11\n- `terminal/src/main/java/com/branchbase/terminal/MainDispatchMonitor.kt` — +85 −0\n- `terminal/src/main/java/com/branchbase/terminal/TerminalSession.kt` — +56 −13\n- `docs/specs/VERSION-NOTES.md` — +55 −1\n- `docs/specs/terminal-design.md` — +32 −8\n- `version.properties` — +1 −1\n\n</details>\n\n### Changes by type\n\n| Type | Commits |\n|---|---:|\n| Bug fixes | 3 |\n\n### Commit description references\n\n> Each entry links to the full commit message; only the subject is quoted here.\n\n- [`0c083c6`](https://github.com/SunsetRNE/Branchbase-Android/commit/0c083c6c0c82b56bbeb473c067cd9d20bf6b3aa5) Fix duplicated prompt in landscape: when mksh redraws the prompt on its input row after a resize, the stale prompt row above it is now deleted (cursor up, erase line, delete line), so only one prompt line remains in both orientations — @SunsetRNE\n- [`5c12fe5`](https://github.com/SunsetRNE/Branchbase-Android/commit/5c12fe501f0b120212bdb0e11bd7f60b4f2e6d41) Fix garbled echo of long command lines: when the prompt is wider than columns − 10 the restored prompt is followed by a newline (prompt on its own row, cursor at column 0 of the next row, matching what mksh expects), and the restore is skipped when the row above already shows the same prompt — @SunsetRNE\n- [`5b06913`](https://github.com/SunsetRNE/Branchbase-Android/commit/5b069130ef2f5a56ea2704d009faa88e4808b680) Terminal rendering fix: PTY output is fed to the emulator by the reader thread only while the main thread is idle, in small adaptive chunks; the main thread waits for the current chunk before dispatching a message, so the emulator is never touched by two threads at once — @SunsetRNE\n\n### Contributors\n\n- @SunsetRNE — 3 commits",
+        "zh": "> 上面的英文区与这里的中文区各自完整；中文是权威正文，两边由同一份数据生成。\n\n**Branchbase** — Android 上的第三方 GitHub 客户端（Jetpack Compose 界面 + Rust 内核）。\n\n| 渠道 | 包名 | 签名 | 说明 |\n|---|---|---|---|\n| 正式版 | `com.branchbase` | Release 签名 | 非预发布 |\n| Beta | `com.branchbase.beta` | 共用 beta 签名 | 预发布 |\n| Dev | `com.branchbase.dev` | 共用 beta 签名 | 可与正式版并排安装 |\n| Test | `com.branchbase.test` | 共用 beta 签名 | 可与正式版并排安装 |\n\n- 文档：[README](https://github.com/SunsetRNE/Branchbase-Android#readme) · [设计规格（中文权威）](https://github.com/SunsetRNE/Branchbase-Android/blob/main/docs/specs/)\n- 许可证：MIT。\n\n### 代码变更引用\n\n- **完整对比**：[`v2.3.7-20261231-1400-3e5cb0d-beta` → `v2.3.7-20261231-1811-0c083c6-beta`](https://github.com/SunsetRNE/Branchbase-Android/compare/v2.3.7-20261231-1400-3e5cb0d-beta...v2.3.7-20261231-1811-0c083c6-beta)\n- **变更范围**：**3** 个提交 · **9** 个文件 · +1003 −67\n- **上一发布**：[`v2.3.7-20261231-1400-3e5cb0d-beta`](https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.7-20261231-1400-3e5cb0d-beta)\n\n<details>\n<summary>变更文件（9 个，点击展开）</summary>\n\n- `app/src/test/java/com/branchbase/terminal/OutputGateTest.kt` — +281 −0\n- `app/src/test/java/com/branchbase/terminal/PromptEraseRestorerTest.kt` — +181 −33\n- `terminal/src/main/java/com/branchbase/terminal/OutputGate.kt` — +177 −0\n- `terminal/src/main/java/com/branchbase/terminal/PromptEraseRestorer.kt` — +135 −11\n- `terminal/src/main/java/com/branchbase/terminal/MainDispatchMonitor.kt` — +85 −0\n- `terminal/src/main/java/com/branchbase/terminal/TerminalSession.kt` — +56 −13\n- `docs/specs/VERSION-NOTES.md` — +55 −1\n- `docs/specs/terminal-design.md` — +32 −8\n- `version.properties` — +1 −1\n\n</details>\n\n### 按类型分组\n\n| 类型 | 提交数 |\n|---|---:|\n| 缺陷修复 | 3 |\n\n### 代码提交描述引用\n\n> 每条都链接到完整提交正文；这里只引用标题，便于扫读。\n\n- [`0c083c6`](https://github.com/SunsetRNE/Branchbase-Android/commit/0c083c6c0c82b56bbeb473c067cd9d20bf6b3aa5) fix(terminal): 终端横屏两行提示符修复（2.3.7 / versionCode 850） — @SunsetRNE\n- [`5c12fe5`](https://github.com/SunsetRNE/Branchbase-Android/commit/5c12fe501f0b120212bdb0e11bd7f60b4f2e6d41) fix(terminal): 终端提示符过宽时的补画错位修复（2.3.7 / versionCode 849） — @SunsetRNE\n- [`5b06913`](https://github.com/SunsetRNE/Branchbase-Android/commit/5b069130ef2f5a56ea2704d009faa88e4808b680) fix(terminal): 终端渲染修复 —— 输出改由读线程在主线程空闲时喂模拟器（2.3.7 / versionCode 848） — @SunsetRNE\n\n### 贡献者\n\n- @SunsetRNE —— 3 个提交"
       },
-      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.7-20261231-1400-3e5cb0d-beta"
+      "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/tag/v2.3.7-20261231-1811-0c083c6-beta"
     }
   },
   "builds": {
@@ -47,13 +47,13 @@
           "sha256": "60c441a2a3d9584b5b670a7fbc98535a032aa35721954875d70e2b410eb15c66"
         },
         "prerelease": {
-          "versionCode": 847,
+          "versionCode": 850,
           "versionName": "2.3.7",
           "minSupported": 0,
-          "release": "v2.3.7-20261231-1400-3e5cb0d-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.7-20261231-1400-3e5cb0d-beta/Branchbase-2.3.7-20261231-1400-3e5cb0d-debug-arm64-v8a.apk",
-          "size": 44477328,
-          "sha256": "5883b12263864c3cb4bfdfd63f95b55ce5b4deeee80e5cbf841b8a8a95960cc1"
+          "release": "v2.3.7-20261231-1811-0c083c6-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.7-20261231-1811-0c083c6-beta/Branchbase-2.3.7-20261231-1811-0c083c6-debug-arm64-v8a.apk",
+          "size": 44493712,
+          "sha256": "54598858d3fd21443ded10d615b352d3b0528aecc1c307def86a32e418e53465"
         }
       }
     },
@@ -70,13 +70,13 @@
           "sha256": "6e73be17b4750080577990154631964e40a974ca796b1dccffc389a833dc41ce"
         },
         "prerelease": {
-          "versionCode": 847,
+          "versionCode": 850,
           "versionName": "2.3.7",
           "minSupported": 0,
-          "release": "v2.3.7-20261231-1400-3e5cb0d-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.7-20261231-1400-3e5cb0d-beta/Branchbase-2.3.7-20261231-1400-3e5cb0d-dev-arm64-v8a.apk",
-          "size": 44362002,
-          "sha256": "324aac189c422049214419678b26904fbecf000e6ed149f879e5605deb3d79dd"
+          "release": "v2.3.7-20261231-1811-0c083c6-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.7-20261231-1811-0c083c6-beta/Branchbase-2.3.7-20261231-1811-0c083c6-dev-arm64-v8a.apk",
+          "size": 44361998,
+          "sha256": "f160563759ee4590b5f69b4c15b2b2bdf594621a5de1fed661049356a06c6bf1"
         }
       }
     },
@@ -93,13 +93,13 @@
           "sha256": "e16c8d29b889b79cced7c29b47074d61625bfcfc3a206c46d1c9738033e22c4b"
         },
         "prerelease": {
-          "versionCode": 847,
+          "versionCode": 850,
           "versionName": "2.3.7",
           "minSupported": 0,
-          "release": "v2.3.7-20261231-1400-3e5cb0d-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.7-20261231-1400-3e5cb0d-beta/Branchbase-2.3.7-20261231-1400-3e5cb0d-test-arm64-v8a.apk",
-          "size": 44361994,
-          "sha256": "2f4985c66fb06dfcad5dfbb96b0c31dac940676d9f094ea7c8dbbd4cf7b093d5"
+          "release": "v2.3.7-20261231-1811-0c083c6-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.7-20261231-1811-0c083c6-beta/Branchbase-2.3.7-20261231-1811-0c083c6-test-arm64-v8a.apk",
+          "size": 44361990,
+          "sha256": "d8dafb2270f9626cb343e1de06b87c69e798b723b3d726c7501e2c6b3cfa33e4"
         }
       }
     },
@@ -116,13 +116,13 @@
           "sha256": "3843bcc4a42f6e32acd4dfbd2bfb3b6ef8e59f33adbed8d631dcccfb47e0fe88"
         },
         "prerelease": {
-          "versionCode": 847,
+          "versionCode": 850,
           "versionName": "2.3.7",
           "minSupported": 0,
-          "release": "v2.3.7-20261231-1400-3e5cb0d-beta",
-          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.7-20261231-1400-3e5cb0d-beta/Branchbase-2.3.7-20261231-1400-3e5cb0d-perfBeta-arm64-v8a.apk",
+          "release": "v2.3.7-20261231-1811-0c083c6-beta",
+          "url": "https://github.com/SunsetRNE/Branchbase-Android/releases/download/v2.3.7-20261231-1811-0c083c6-beta/Branchbase-2.3.7-20261231-1811-0c083c6-perfBeta-arm64-v8a.apk",
           "size": 22515314,
-          "sha256": "e0280f7711bf599949ed61211eed9b9948e6dd45dec04290e57bfc5e42c70687"
+          "sha256": "94b00ecf1597bbba14a78452da6c4121d716b0bbdc4101963a2e5b78e3e2e59a"
         }
       }
     }
